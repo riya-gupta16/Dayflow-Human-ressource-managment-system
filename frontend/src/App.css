@@ -1,0 +1,538 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #18212f;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================
+   AUTH
+========================= */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  padding: 40px;
+  background:
+    radial-gradient(circle at 15% 20%, #e9ddff 0, transparent 30%),
+    radial-gradient(circle at 85% 80%, #dceaff 0, transparent 30%),
+    #f6f8fc;
+}
+
+.auth-brand {
+  width: 420px;
+}
+
+.auth-brand h1 {
+  margin: 18px 0 8px;
+  font-size: 58px;
+  letter-spacing: -3px;
+}
+
+.auth-brand p {
+  margin: 0;
+  color: #667085;
+  font-size: 18px;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #6d4aff;
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+  box-shadow: 0 10px 25px rgba(109, 74, 255, 0.25);
+}
+
+.brand-icon.large {
+  width: 68px;
+  height: 68px;
+  font-size: 34px;
+  border-radius: 20px;
+}
+
+.auth-card {
+  width: 520px;
+  background: white;
+  padding: 34px;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(16, 24, 40, 0.1);
+}
+
+.auth-card h3 {
+  margin: 0 0 22px;
+  font-size: 25px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #344054;
+}
+
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+  border-color: #6d4aff;
+  box-shadow: 0 0 0 3px rgba(109, 74, 255, 0.1);
+}
+
+.auth-card button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  background: #6d4aff;
+  color: white;
+  font-weight: 700;
+}
+
+.auth-card button:hover {
+  background: #5a3ce0;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0;
+  color: #98a2b3;
+  font-size: 13px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: #eaecf0;
+}
+
+.error {
+  color: #d92d20;
+  font-size: 14px;
+}
+
+.success {
+  color: #039855;
+  font-size: 14px;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f7fb;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  padding: 24px 16px;
+  background: #111827;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px 35px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.brand span {
+  color: #98a2b3;
+  font-size: 11px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar nav button {
+  border: none;
+  background: transparent;
+  color: #cbd5e1;
+  text-align: left;
+  padding: 13px 14px;
+  border-radius: 10px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.sidebar nav button:hover,
+.sidebar nav button.active {
+  background: #6d4aff;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.user-mini,
+.top-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-mini {
+  padding: 15px 10px;
+  border-top: 1px solid #293241;
+  margin-bottom: 10px;
+}
+
+.user-mini strong,
+.user-mini span,
+.top-user strong,
+.top-user span {
+  display: block;
+}
+
+.user-mini strong,
+.top-user strong {
+  font-size: 13px;
+}
+
+.user-mini span,
+.top-user span {
+  font-size: 11px;
+  color: #98a2b3;
+  margin-top: 3px;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e9ddff;
+  color: #5a3ce0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #374151;
+  border-radius: 9px;
+  background: transparent;
+  color: #d1d5db;
+}
+
+.logout-btn:hover {
+  background: #1f2937;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 86px;
+  background: white;
+  border-bottom: 1px solid #eaecf0;
+  padding: 0 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar p {
+  margin: 0;
+  font-size: 10px;
+  color: #98a2b3;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.topbar h2 {
+  margin: 3px 0 0;
+  font-size: 25px;
+}
+
+.top-user {
+  padding-right: 10px;
+}
+
+.content-area {
+  padding: 35px;
+}
+
+/* =========================
+   DASHBOARD HOME
+========================= */
+
+.welcome-card {
+  background: white;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.05);
+}
+
+.eyebrow {
+  color: #6d4aff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.welcome-card h2 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.welcome-card > div > p:last-child {
+  color: #667085;
+}
+
+.quick-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.quick-grid button {
+  border: 1px solid #eaecf0;
+  border-radius: 15px;
+  padding: 22px;
+  background: white;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.quick-grid button:hover {
+  border-color: #6d4aff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(16, 24, 40, 0.08);
+}
+
+.quick-grid span {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.quick-grid strong,
+.quick-grid small {
+  display: block;
+}
+
+.quick-grid strong {
+  font-size: 16px;
+}
+
+.quick-grid small {
+  margin-top: 5px;
+  color: #667085;
+}
+
+/* =========================
+   EXISTING MODULES
+========================= */
+
+.profile-view,
+.payroll-view,
+.admin-payroll-view,
+.leave-list,
+.attendance-view {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.05);
+}
+
+.profile-view h3,
+.payroll-view h3,
+.admin-payroll-view h3,
+.leave-list h3,
+.attendance-view h3 {
+  margin-top: 0;
+  font-size: 23px;
+}
+
+.profile-view input {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 7px 0 15px;
+  padding: 10px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+}
+
+.profile-view button,
+.payroll-view button,
+.leave-list button,
+.attendance-view button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #6d4aff;
+  color: white;
+  margin-right: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 13px;
+  border-bottom: 1px solid #eaecf0;
+}
+
+th {
+  color: #667085;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status-approved {
+  background: #dcfae6;
+  color: #067647;
+}
+
+.status-pending {
+  background: #fef0c7;
+  color: #b54708;
+}
+
+.status-rejected {
+  background: #fee4e2;
+  color: #b42318;
+}
+
+.actions,
+.range-toggle {
+  margin: 15px 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .auth-page {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .auth-brand {
+    width: 100%;
+    max-width: 520px;
+  }
+
+  .sidebar {
+    width: 210px;
+  }
+
+  .content-area {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .app-shell {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .topbar {
+    padding: 0 20px;
+  }
+
+  .quick-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-card {
+    width: 100%;
+  }
+
+  .auth-page {
+    padding: 20px;
+  }
+}
