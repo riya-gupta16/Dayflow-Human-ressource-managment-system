@@ -1,4 +1,4 @@
-const Payroll = require("../models/Payroll");
+const Payroll = require("./Payroll");
 
 // GET /api/payroll/me
 const getMyPayroll = async (req, res) => {

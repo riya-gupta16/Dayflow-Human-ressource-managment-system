@@ -1,11 +1,11 @@
 const express = require("express");
-const { protect, adminOnly } = require("../middleware/auth");
+const { protect, adminOnly } = require("../../shared/middleware/auth");
 const {
   getMyProfile,
   updateMyProfile,
   adminUpdateProfile,
   getAllProfiles,
-} = require("../controllers/profileController");
+} = require("./profileController");
 
 const router = express.Router();
 

@@ -1,5 +1,5 @@
-const Attendance = require("../models/Attendance");
-const Leave = require("../models/Leave");
+const Attendance = require("./Attendance");
+const Leave = require("../leave/Leave");
 
 const todayStr = () => new Date().toISOString().split("T")[0];
 

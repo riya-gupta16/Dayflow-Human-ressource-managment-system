@@ -1,6 +1,6 @@
 const express = require("express");
-const { protect, adminOnly } = require("../middleware/auth");
-const { getMyPayroll, getAllPayroll, updatePayroll } = require("../controllers/payrollController");
+const { protect, adminOnly } = require("../../shared/middleware/auth");
+const { getMyPayroll, getAllPayroll, updatePayroll } = require("./payrollController");
 
 const router = express.Router();
 

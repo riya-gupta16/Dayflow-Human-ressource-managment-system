@@ -1,5 +1,5 @@
 const express = require("express");
-const { signup, verifyEmail, login } = require("../controllers/authController");
+const { signup, verifyEmail, login } = require("./authController");
 
 const router = express.Router();
 

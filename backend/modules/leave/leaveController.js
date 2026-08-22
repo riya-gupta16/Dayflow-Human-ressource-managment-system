@@ -1,5 +1,5 @@
-const Leave = require("../models/Leave");
-const User = require("../models/User");
+const Leave = require("./Leave");
+const User = require("../../shared/models/User");
 
 const daysBetween = (start, end) => {
   const ms = new Date(end) - new Date(start);

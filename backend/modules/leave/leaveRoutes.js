@@ -1,11 +1,11 @@
 const express = require("express");
-const { protect, adminOnly } = require("../middleware/auth");
+const { protect, adminOnly } = require("../../shared/middleware/auth");
 const {
   applyLeave,
   getMyLeaves,
   getAllLeaves,
   updateLeaveStatus,
-} = require("../controllers/leaveController");
+} = require("./leaveController");
 
 const router = express.Router();
 
